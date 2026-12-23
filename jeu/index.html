@@ -37,8 +37,8 @@ body.planque{background:#0a57a3 url(/i/planque.jpg) 50% 100%/cover fixed;color:#
 .titre{display:block;width:88%;margin:0 auto;padding-top:calc(34px + var(--ht))}
 .porte{display:block;margin:26px 26px 0 auto;width:46%}.porte img{width:100%;display:block}
 .porte b{display:block;font-weight:800;font-size:22px;margin-top:4px}
-.homebas{position:fixed;left:0;right:0;bottom:calc(max(18px,6px + var(--hb)) + 30px);display:flex;justify-content:center;gap:30px}
-.ver{position:fixed;left:0;right:0;width:max-content;margin:0 auto;bottom:max(18px,6px + var(--hb));font-size:13px;font-weight:700;color:#666;padding:6px 18px;white-space:nowrap}.neuf{text-align:left;padding:12px 2px;border-bottom:1px solid #0002}.neuf b{display:block;font-size:18px}.neuf small{opacity:.65}.neuf ul{margin:6px 0 0;padding-left:18px}.neuf li{margin:4px 0;line-height:1.35}
+.homebas{position:fixed;left:0;right:0;bottom:calc(max(14px,4px + var(--hb)) + 48px);display:flex;justify-content:center;gap:30px}
+.ver{position:fixed;left:0;right:0;bottom:max(14px,4px + var(--hb));display:flex;justify-content:center;align-items:center;gap:8px}.ver button{height:34px;border-radius:17px;padding:0 15px;font-size:14px;font-weight:800;white-space:nowrap}.vern{background:#fff;color:#333;box-shadow:0 2px 5px #0002}.verm{background:#1b9e62;color:#fff;box-shadow:0 2px 5px #0003;min-width:128px}.verm.va{background:#8a8f98;opacity:1}.verm.ok{background:#fff;color:#137a49}.verm.non{background:#f08a24}.neuf{text-align:left;padding:12px 2px;border-bottom:1px solid #0002}.neuf b{display:block;font-size:18px}.neuf small{opacity:.65}.neuf ul{margin:6px 0 0;padding-left:18px}.neuf li{margin:4px 0;line-height:1.35}
 .homebas button{width:78px;font-size:14px;font-weight:800}.homebas img{width:58px;height:58px;display:block;margin:0 auto 4px}
 /* derriere la porte : choix du mode */
 .planque main{display:flex;flex-direction:column;padding-bottom:calc(18px + var(--hb))}.planque h1{font-size:28px;text-shadow:0 3px 12px #00204a}
@@ -184,15 +184,17 @@ html,body{overflow-x:clip}
 @media(max-height:680px){.fen.mot-fen:has(.anec){--h:calc(100vh - 404px - var(--ht) - var(--hb));margin-top:14px;padding-top:6px;padding-bottom:9px}.mot-fen:has(.anec) .av{display:none}.mot-fen:has(.anec) .boite{margin-top:5px;min-height:164px}.mot-fen:has(.anec) .boite img.ph{height:max(60px,calc(var(--h) - 100px))}.mot-fen .anec{font-size:14.5px;padding-top:7px;margin-top:24px}.mot-fen:has(.anec) .bt{margin-top:9px}}
 .deux em{display:block;font-style:normal;font-size:12.5px;line-height:1.2;color:#0b7f86;font-weight:700;margin-top:3px}
 /* iPhone proches */
-.acote{position:fixed;left:14px;right:14px;bottom:calc(max(26px,8px + var(--hb)) + 104px);max-width:452px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:9px;z-index:1;animation:pousse .45s cubic-bezier(.2,.9,.3,1.15) both}
+.acote{position:fixed;left:14px;right:14px;bottom:calc(max(26px,8px + var(--hb)) + 124px);max-width:452px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:9px;z-index:1;animation:pousse .45s cubic-bezier(.2,.9,.3,1.15) both}
 .acote .cm{padding:9px 12px;gap:11px;width:100%;max-width:none;margin:0;box-sizing:border-box}.acote .cm img{width:50px;height:50px}.acote .cm span{flex:1;min-width:0}.acote .cm b{font-size:18px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.acote .cm small{margin-top:2px}
 .acote i{font-style:normal;font-weight:800;background:#fff;color:#0a68ad;border-radius:99px;padding:9px 14px;font-size:15.5px;flex:none}
+@media(max-height:640px){.acote{bottom:calc(max(26px,8px + var(--hb)) + 104px)}}
 .chez{font-weight:800;font-size:20px;margin:16px 0 0}
 .mots.proche{margin-top:10px}.mots.proche>img{width:44px;height:44px;object-fit:contain;flex:none}.mots.proche b{display:block}.mots.proche small{display:block}
 #loin{position:fixed;inset:0;z-index:60;background:#0009;display:grid;place-items:center;padding:20px}#loin img{width:84px;margin:auto;display:block}#loin .gris{margin:18px auto 0;min-width:170px}
 .pasapas{font-size:16.5px;max-width:350px;margin:14px auto;text-wrap:balance}.champ{display:block;margin:10px auto 0;max-width:340px}.champ small{display:block;font-weight:800;font-size:14.5px;margin-bottom:-8px}
 .points{display:flex;justify-content:center;gap:8px;margin:8px}.points i{width:9px;height:9px;border-radius:9px;background:#0003}.points i.oui{background:#12b98a;width:24px}
 a.mots.proche{color:inherit;text-decoration:none}
+
 .ouverture{position:fixed;inset:0;z-index:20;overflow:hidden;background:#fc0;touch-action:none;-webkit-tap-highlight-color:transparent}
 .ouverture-film{position:absolute;left:0;top:0;transform-origin:0 0;display:block;will-change:transform,opacity;pointer-events:none}
 .ouverture-objet{position:absolute!important;margin:0!important;animation:none!important;pointer-events:none;will-change:transform,opacity;transform-origin:50% 50%}
@@ -3184,18 +3186,19 @@ g.Toucher={brancher,debrancher,variante};
 </script>
 <script>
 const VERSIONS=[
-{"n": 12, "date": "24 décembre 2026", "titre": "Mises à jour automatiques", "quoi": ["Le jeu se met à jour tout seul, sans rien réinstaller", "La version et l’historique sont visibles dans le jeu"]},
-{"n": 11, "date": "24 décembre 2026", "titre": "L'appli Android", "quoi": ["Vraie appli Android : mêmes animations, vibrations, sons et voix que sur iPhone", "Android peut créer le Wi-Fi de la partie tout seul, sans box ni mot de passe à taper", "Un Android qui scanne le QR code peut installer l'appli directement", "iPhone : les animations restent même en économie d'énergie ou avec « Réduire les animations »", "iPhone : vibrations plus fortes, et complètes quand on rejoint un ami", "Réglages : bouton pour couper les animations"]},
-{"n": 10, "date": "23 décembre 2026", "titre": "Jouer sans Internet", "quoi": ["« Partie de ... » apparaît toute seule sur les iPhone à côté : on touche « Rejoindre »", "Pas de Wi-Fi ? Deux QR codes : un pour se connecter, un pour jouer", "Si on s'éloigne, la partie reprend toute seule"]},
-{"n": 9, "date": "23 décembre 2026", "titre": "Des milliers de mots", "quoi": ["4 122 mots, tous avec une photo, dans 33 catégories", "Presque 2 000 parties avant de revoir un mot", "« Même nom, autre tête » : par exemple Luffy de l'animé contre Luffy de la série", "4 nouvelles animations, jeu plus fluide", "Première version sur iPhone 13"]},
-{"n": 8, "date": "23 décembre 2026", "titre": "Missions et anecdotes", "quoi": ["Missions secrètes", "Radar secret pour noter les suspects", "Une anecdote sous les mots", "« Les deux mots » s'affrontent en 3D à la fin, puis les scores"]},
-{"n": 7, "date": "23 décembre 2026", "titre": "Retouches", "quoi": ["Décor 3D derrière la porte « Jouer »", "« À toi ! » plus visible, avec une lumière sur celui qui parle", "La carte s'envole et s'ouvre pour montrer le mot et l'image", "Images des attaques refaites (Rasengan, Chidori...)"]},
-{"n": 6, "date": "23 décembre 2026", "titre": "Plein écran", "quoi": ["Le jeu s'adapte à tous les iPhone, avec ou sans encoche"]},
-{"n": 5, "date": "23 décembre 2026", "titre": "Les grandes animations", "quoi": ["13 nouvelles animations : distribution, vote, égalité, scores..."]},
-{"n": 4, "date": "23 décembre 2026", "titre": "Cartes et bruitages", "quoi": ["Chacun choisit sa carte", "Films 3D pour les rôles et les victoires, bruitages", "Le téléphone vibre quand c'est ton tour", "Bouton retour partout"]},
-{"n": 3, "date": "23 décembre 2026", "titre": "Comme le vrai jeu", "quoi": ["Écrans refaits d'après le jeu original", "Mode « Un seul téléphone » qu'on se passe", "Choix des rôles visible avant de lancer"]},
-{"n": 2, "date": "23 décembre 2026", "titre": "Images, voix et musique", "quoi": ["14 catégories avec des images, dont Disney et Pixar", "Musique d'ambiance et voix qui annonce les tours", "On passe au vote quand la majorité le demande"]},
-{"n": 1, "date": "23 décembre 2026", "titre": "La première", "quoi": ["Multijoueur local avec QR code, sur le S10e puis sur l'iPhone X"]}
+{"n": 13, "nom": "1.0", "date": "24 décembre 2026", "titre": "La version 1.0", "quoi": ["Le jeu passe en version 1.0", "Un bouton « Mettre à jour » à l’accueil, à côté du numéro de version"]},
+{"n": 12, "nom": "0.12", "date": "24 décembre 2026", "titre": "Mises à jour automatiques", "quoi": ["Le jeu se met à jour tout seul, sans rien réinstaller", "La version et l’historique sont visibles dans le jeu"]},
+{"n": 11, "nom": "0.11", "date": "24 décembre 2026", "titre": "L'appli Android", "quoi": ["Vraie appli Android : mêmes animations, vibrations, sons et voix que sur iPhone", "Android peut créer le Wi-Fi de la partie tout seul, sans box ni mot de passe à taper", "Un Android qui scanne le QR code peut installer l'appli directement", "iPhone : les animations restent même en économie d'énergie ou avec « Réduire les animations »", "iPhone : vibrations plus fortes, et complètes quand on rejoint un ami", "Réglages : bouton pour couper les animations"]},
+{"n": 10, "nom": "0.10", "date": "23 décembre 2026", "titre": "Jouer sans Internet", "quoi": ["« Partie de ... » apparaît toute seule sur les iPhone à côté : on touche « Rejoindre »", "Pas de Wi-Fi ? Deux QR codes : un pour se connecter, un pour jouer", "Si on s'éloigne, la partie reprend toute seule"]},
+{"n": 9, "nom": "0.9", "date": "23 décembre 2026", "titre": "Des milliers de mots", "quoi": ["4 122 mots, tous avec une photo, dans 33 catégories", "Presque 2 000 parties avant de revoir un mot", "« Même nom, autre tête » : par exemple Luffy de l'animé contre Luffy de la série", "4 nouvelles animations, jeu plus fluide", "Première version sur iPhone 13"]},
+{"n": 8, "nom": "0.8", "date": "23 décembre 2026", "titre": "Missions et anecdotes", "quoi": ["Missions secrètes", "Radar secret pour noter les suspects", "Une anecdote sous les mots", "« Les deux mots » s'affrontent en 3D à la fin, puis les scores"]},
+{"n": 7, "nom": "0.7", "date": "23 décembre 2026", "titre": "Retouches", "quoi": ["Décor 3D derrière la porte « Jouer »", "« À toi ! » plus visible, avec une lumière sur celui qui parle", "La carte s'envole et s'ouvre pour montrer le mot et l'image", "Images des attaques refaites (Rasengan, Chidori...)"]},
+{"n": 6, "nom": "0.6", "date": "23 décembre 2026", "titre": "Plein écran", "quoi": ["Le jeu s'adapte à tous les iPhone, avec ou sans encoche"]},
+{"n": 5, "nom": "0.5", "date": "23 décembre 2026", "titre": "Les grandes animations", "quoi": ["13 nouvelles animations : distribution, vote, égalité, scores..."]},
+{"n": 4, "nom": "0.4", "date": "23 décembre 2026", "titre": "Cartes et bruitages", "quoi": ["Chacun choisit sa carte", "Films 3D pour les rôles et les victoires, bruitages", "Le téléphone vibre quand c'est ton tour", "Bouton retour partout"]},
+{"n": 3, "nom": "0.3", "date": "23 décembre 2026", "titre": "Comme le vrai jeu", "quoi": ["Écrans refaits d'après le jeu original", "Mode « Un seul téléphone » qu'on se passe", "Choix des rôles visible avant de lancer"]},
+{"n": 2, "nom": "0.2", "date": "23 décembre 2026", "titre": "Images, voix et musique", "quoi": ["14 catégories avec des images, dont Disney et Pixar", "Musique d'ambiance et voix qui annonce les tours", "On passe au vote quand la majorité le demande"]},
+{"n": 1, "nom": "0.1", "date": "23 décembre 2026", "titre": "La première", "quoi": ["Multijoueur local avec QR code, sur le S10e puis sur l'iPhone X"]}
 ];
 </script>
 <script>
@@ -3405,12 +3408,18 @@ const recevoir=d=>{ if(!d) return; const avantPr=JSON.stringify([pr,prLu]), chez
 const chezMoi=()=>e&&e.hote&&!e.unTel&&!e.moi;
 // ---- mises a jour : telechargees en silence, posees quand on est a l'accueil et que personne ne joue ----
 let nouveau=0,bonne=false,pose=false;
-const MAJETAT=()=>{const m=pr.maj;if(!m)return 'L’historique du jeu';return {jour:'Le jeu est à jour.',cherche:'Recherche…',charge:'Téléchargement de la mise à jour…',prete:'La version '+m.n+' est prête. Elle se pose à l’accueil.',appli:m.installable?'La version '+m.n+' est prête à installer.':'La version '+m.n+' demande de réinstaller l’appli.',installe:'Installation…',hors:'Pas d’Internet : je réessaierai plus tard.'}[m.etat]||''};
+const MAJETAT=()=>{const m=pr.maj;if(!m)return 'L’historique du jeu';return {jour:'Le jeu est à jour.',cherche:'Recherche…',charge:'Téléchargement de la mise à jour…',prete:'Une nouvelle version est prête. Elle se pose à l’accueil.',appli:m.installable?'Une nouvelle version est prête à installer.':'La nouvelle version demande de réinstaller l’appli.',installe:'Installation…',hors:'Pas d’Internet : je réessaierai plus tard.'}[m.etat]||''};
 {const v=lire('vue',0);if(SON&&v&&v<VERSIONS[0].n)nouveau=v;if(SON)ecrire('vue',VERSIONS[0].n)}
+// le bouton a cote du numero : il cherche, dit ce qu'il trouve, puis redevient « Mettre a jour » ; une nouveaute se pose toute seule
+let majVu=0;
+const majBouton=()=>{const t=pr.maj?pr.maj.etat:'',vu=Date.now()<majVu;return t==='charge'||t==='prete'||t==='installe'?['va','Téléchargement…']:vu&&t==='cherche'?['va','Recherche…']:vu&&t==='jour'?['ok','✓ À jour']:vu&&t==='hors'?['non','Pas d’Internet']:vu&&t==='appli'?['non',pr.maj.installable?'Touche Installer':'À réinstaller']:['','Mettre à jour']};
+async function majClic(){ bruit('valide');majVu=Date.now()+30000;pr.maj={...pr.maj,etat:'cherche'};refaire();const d=await proches({a:'verifier'});await new Promise(r=>setTimeout(r,700));
+  for(let i=0;i<40;i++){recevoir(await proches({}));if(!pr.maj||pr.maj.etat!=='cherche')break;await new Promise(r=>setTimeout(r,400))}
+  majVu=Date.now()+3500;refaire();setTimeout(()=>{if(chezMoi()&&!panneau)refaire()},3700) }
 async function majPas(){
   if(!bonne&&e&&$('m').childElementCount){bonne=true;await proches({a:'bonne'});if(nouveau&&chezMoi()&&!panneau){panneau='versions';refaire()}}
   if(pose||!pr.maj||pr.maj.etat!=='prete'||!chezMoi()||pr.chez||choix||panneau||question||gel||e.joueurs.length||e.phase!=='salon') return;
-  pose=true;document.body.append(h('div',{id:'loin'},h('div',{class:'fen'},im('ligne'),h('h2',{textContent:'Mise à jour…'}),h('p',{textContent:'Version '+pr.maj.n}))));
+  pose=true;document.body.append(h('div',{id:'loin'},h('div',{class:'fen'},im('ligne'),h('h2',{textContent:'Mise à jour…'}),h('p',{textContent:'Ça prend une seconde.'}))));
   await new Promise(r=>setTimeout(r,900));const d=await proches({a:'maj'});if(d&&d.fait) location.reload(); else{pose=false;loin();const l=$('loin');if(l)l.remove()}
 }
 if(SON) (async function voisins(){ if(!document.hidden&&(!prLu||pr.chez||chezMoi())) recevoir(await proches(chezMoi()&&!pr.chez?{a:'chercher'}:{})); try{await majPas()}catch(x){pose=false} setTimeout(voisins,pr.chez?700:1200) })();
@@ -3473,7 +3482,7 @@ const roles=()=>[e.uc&&e.uc+'\u00a0Undercover',e.blanc&&e.blanc+'\u00a0Mr.\u00a0
 function accueil(){
   if(e.hote&&choix==='mode') return planque();
   if(e.hote&&choix!=='multi') return [im('titrea','titre'),h('button',{class:'porte',onclick:x=>Transitions.jouer({porte:x.currentTarget,vibre,changer:()=>{choix='mode';refaire()}})},im('entree','','.svg'),h('b',{textContent:'Jouer'})),acote(),nouvelleAppli(),
-    h('div',{class:'homebas'},h('button',{onclick:ouvre('reglages')},im('roue','','.svg'),'Réglages'),h('button',{onclick:ouvre('regles')},im('livre','','.svg'),'Règles')),h('button',{class:'ver',textContent:'Version '+VERSIONS[0].n,onclick:ouvre('versions')})];
+    h('div',{class:'homebas'},h('button',{onclick:ouvre('reglages')},im('roue','','.svg'),'Réglages'),h('button',{onclick:ouvre('regles')},im('livre','','.svg'),'Règles')),h('div',{class:'ver'},h('button',{class:'vern',textContent:'Version '+VERSIONS[0].nom,ariaLabel:'Version '+VERSIONS[0].nom+', historique',onclick:ouvre('versions')}),SON&&h('button',{class:'verm '+majBouton()[0],textContent:majBouton()[1],disabled:majBouton()[0]==='va',onclick:majClic}))];
   const i=h('input',{id:'prenom',class:'nom',type:'text',maxLength:12,placeholder:'Choisis un nom',autocomplete:'off'}),ok=()=>{ecrire('prenom',i.value.trim());agir('rejoindre',{v:i.value})};
   if(SON&&!$('prenom')) i.value=lire('prenom','');
   i.onkeydown=k=>{if(k.key==='Enter')ok()};
@@ -3482,7 +3491,7 @@ function accueil(){
 // les parties des iPhone a cote, sur l'accueil : un appui et on y est
 const acote=()=>pr.parties.length>0&&h('div',{class:'acote'},pr.parties.slice(0,3).map(n=>h('button',{class:'cm multi',onclick:()=>entrer(n)},im('ligne'),h('span',{},h('b',{textContent:'Partie de '+n}),h('small',{textContent:'Juste à côté de toi'})),h('i',{textContent:'Rejoindre'}))));
 // Android : quand le programme lui-meme change, un appui suffit
-const nouvelleAppli=()=>pr.maj&&pr.maj.installable&&!pr.parties.length&&h('div',{class:'acote'},h('button',{class:'cm multi',onclick:async()=>recevoir(await proches({a:'installer'}))},im('ligne'),h('span',{},h('b',{textContent:'Version '+pr.maj.n}),h('small',{textContent:pr.maj.etat==='installe'?'Téléchargement…':'Prête à installer'})),h('i',{textContent:'Installer'})));
+const nouvelleAppli=()=>pr.maj&&pr.maj.installable&&!pr.parties.length&&h('div',{class:'acote'},h('button',{class:'cm multi',onclick:async()=>recevoir(await proches({a:'installer'}))},im('ligne'),h('span',{},h('b',{textContent:'Nouvelle appli'}),h('small',{textContent:pr.maj.etat==='installe'?'Téléchargement…':'Prête à installer'})),h('i',{textContent:'Installer'})));
 // derrière la porte : la planque, où l'équipe attend ; on y choisit le mode
 const ressortir=()=>{const f=()=>{choix='';refaire()};if(!Transitions.connue())return vague(f);if(gel)return;geler(1800,f);let fait=false;Transitions.jouer({sortie:()=>document.querySelector('.porte'),bruit,vibre,changer:()=>{if(fait||!gel)return;fait=true;degeler(f)}})};
 const planque=()=>[ic('retour','Retour',ressortir,'hg sortir'),h('header',{},h('h1',{textContent:'Vous jouez comment ?'})),
@@ -3681,10 +3690,10 @@ function page(){
   else if(panneau==='joueurs') c=[tete('Liste des joueurs'),e.joueurs.filter(j=>j.nom).map(j=>h('div',{class:'lig'},av(j),h('span',{class:'n',textContent:j.nom+(j.la?'':' (déconnecté)')}),h('b',{textContent:j.pts+' pts'}),!moi(j.id)&&h('button',{class:'x',textContent:'✕',ariaLabel:'Retirer '+j.nom,onclick:()=>demander({t:'Retirer '+j.nom+' ?',oui:'Retirer',cl:'orange',f:()=>agir('retirer',{v:j.id})})})))];
   else if(panneau==='regles') c=[tete('Règles'),REGLES.map(([i,t,s])=>h('div',{class:'regle'},im(i),h('b',{textContent:t}),h('span',{textContent:s})))];
   else if(panneau==='partage') c=partage();
-  else if(panneau==='versions') c=[tete(nouveau?'Le jeu est à jour !':'Version '+VERSIONS[0].n,nouveau?'Voici ce qui change.':MAJETAT()),SON&&!nouveau&&h('button',{class:'tout',textContent:'Vérifier les mises à jour',onclick:async()=>{recevoir(await proches({a:'verifier'}));refaire()}}),(nouveau?VERSIONS.filter(v=>v.n>nouveau):VERSIONS).map(v=>h('div',{class:'neuf'},h('b',{textContent:'Version '+v.n+' · '+v.titre}),h('small',{textContent:v.date}),h('ul',{},v.quoi.map(q=>h('li',{textContent:q})))))];
+  else if(panneau==='versions') c=[tete(nouveau?'Le jeu est à jour !':'Version '+VERSIONS[0].nom,nouveau?'Voici ce qui change.':MAJETAT()),SON&&!nouveau&&h('button',{class:'tout',textContent:'Vérifier les mises à jour',onclick:async()=>{recevoir(await proches({a:'verifier'}));refaire()}}),(nouveau?VERSIONS.filter(v=>v.n>nouveau):VERSIONS).map(v=>h('div',{class:'neuf'},h('b',{textContent:'Version '+v.nom+' · '+v.titre}),h('small',{textContent:v.date}),h('ul',{},v.quoi.map(q=>h('li',{textContent:q})))))];
   else c=[tete('Réglages'),SON&&[h('h2',{textContent:'Le son'}),[['musique','Musique d’ambiance'],['voix','Voix qui annonce'],['bruits','Bruitages']].map(([k,t])=>h('div',{class:'lig'},h('span',{class:'n',textContent:t}),h('button',{class:'inter'+(REG[k]?' oui':''),textContent:REG[k]?'Oui':'Non',ariaLabel:t,onclick:()=>{REG[k]=!REG[k];ecrire('sons',REG);son(k==='musique'?{musique:REG.musique&&!pr.chez}:k==='bruits'?{bruit:REG.bruits?'valide':''}:REG.voix?{dire:'La voix est activée.'}:{dire:''});refaire()}})))],
     h('h2',{textContent:'L’image'}),h('div',{class:'lig'},h('span',{class:'n',textContent:'Animations'}),h('button',{class:'inter'+(CALMER?'':' oui'),textContent:CALMER?'Non':'Oui',ariaLabel:'Animations',onclick:()=>{ecrire('mouvement',CALMER);location.reload()}})),
-    h('h2',{textContent:'La partie'}),h('button',{class:'tout',textContent:'Lire les règles',onclick:ouvre('regles')}),h('button',{class:'tout',textContent:'Version '+VERSIONS[0].n+' · Historique',onclick:ouvre('versions')}),
+    h('h2',{textContent:'La partie'}),h('button',{class:'tout',textContent:'Lire les règles',onclick:ouvre('regles')}),h('button',{class:'tout',textContent:'Version '+VERSIONS[0].nom+' · Historique',onclick:ouvre('versions')}),
     libre&&(e.moi||un())&&h('button',{class:'tout',textContent:'Changer de mode',onclick:()=>demander({t:'Changer de mode ?',s:'La liste des joueurs et les scores seront réinitialisés.',oui:'Changer',f:()=>{panneau='';choix='';agir('mode',{v:''})}})}),
     !libre&&h('button',{class:'tout',textContent:'Terminer la partie',onclick:()=>demander({t:'Terminer la partie ?',s:'Les scores sont gardés.',oui:'Terminer',cl:'orange',f:()=>{panneau='';agir('arreter')}})})];
   p.replaceChildren(h('div',{},...c.flat(3).filter(x=>x)),panneau==='partage'?ic('retour','Retour',()=>{panneau='';pas=pas&&1;refaire()},'hg'):fin); p.scrollTop=y;
