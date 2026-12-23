@@ -1,0 +1,60 @@
+Rasengan|Chidori
+Rasengan|Kamehameha
+Rasengan|Genkidama
+Rasengan|Rasen Shuriken
+Chidori|Raikiri
+Chidori|Éclair noir
+Chidori|Souffle de la foudre
+Raikiri|Godspeed
+Rasen Shuriken|Kienzan
+Multi-clonage|Gomu Gomu no Gatling
+Boule de feu suprême|Hiken
+Boule de feu suprême|Amaterasu
+Amaterasu|Souffle de la flamme
+Susanoo|Titan Assaillant
+Tsukuyomi|Geass
+Tsukuyomi|Extension du territoire
+Kamui|Room
+Shinra Tensei|Hakai
+Shinra Tensei|Violet
+Cercueil de sable|Senbonzakura
+Ouverture des huit portes|Kaioken
+Ouverture des huit portes|Gear 5
+Kamehameha|Final Flash
+Kamehameha|Galick Gun
+Kamehameha|Masenko
+Kamehameha|Getsuga Tensho
+Kamehameha|Cero
+Final Flash|Makankosappo
+Galick Gun|Violet
+Genkidama|Boule de la mort
+Kaioken|Gear 5
+Makankosappo|Cero
+Hakai|Death Note
+Kienzan|Getsuga Tensho
+Morsure du soleil|The World
+Gomu Gomu no Pistol|Detroit Smash
+Gomu Gomu no Pistol|Coup de poing sérieux
+Gomu Gomu no Gatling|Ora Ora
+Gomu Gomu no Gatling|Météores de Pégase
+Hiken|Diable Jambe
+Diable Jambe|Souffle de la flamme
+Santoryu|Souffle de l'eau
+Santoryu|Bankai
+Getsuga Tensho|Bankai
+Senbonzakura|Bankai
+Éclair noir|Detroit Smash
+Extension du territoire|Sanctuaire malveillant
+Extension du territoire|Room
+Souffle de l'eau|Souffle de la flamme
+Souffle de la foudre|Godspeed
+Danse du dieu du feu|Souffle de la flamme
+Detroit Smash|Coup de poing sérieux
+Explosion|Mi-chaud mi-froid
+Explosion|Boule de feu suprême
+Jajanken|Coup de poing sérieux
+Ora Ora|Hokuto Hyakuretsu Ken
+Hokuto Hyakuretsu Ken|Météores de Pégase
+Titan Colossal|Titan Assaillant
+Titan Colossal|Susanoo
+Death Note|Geass

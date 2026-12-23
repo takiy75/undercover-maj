@@ -1,0 +1,40 @@
+Algérie|Maroc
+Algérie|Tunisie
+Maroc|Tunisie
+Égypte|Turquie
+Sénégal|Mali
+Côte d'Ivoire|Cameroun
+Sénégal|Côte d'Ivoire
+France|Belgique
+Belgique|Suisse
+Espagne|Portugal
+Espagne|Italie
+France|Italie
+Allemagne|Autriche
+Angleterre|Irlande
+Turquie|Grèce
+Japon|Chine
+Japon|Corée du Sud
+Corée du Sud|Corée du Nord
+Thaïlande|Vietnam
+Inde|Pakistan
+Brésil|Argentine
+Brésil|Portugal
+États-Unis|Canada
+Mexique|Colombie
+Russie|Ukraine
+Paris|Londres
+Marseille|Lyon
+Marseille|Alger
+Alger|Casablanca
+Dubaï|New York
+New York|Los Angeles
+Los Angeles|Miami
+Dubaï|Miami
+Tokyo|Séoul
+Istanbul|Dubaï
+La Mecque|Médine
+Venise|Amsterdam
+Rome|Athènes
+Rome|Venise
+Rio de Janeiro|Miami

@@ -1,0 +1,86 @@
+Mario|Luigi
+Wario|Waluigi
+Peach|Daisy
+Peach|Zelda
+Toad|Toadette
+Bowser|Bowser Jr.
+Bowser|Ganondorf
+Goomba|Koopa
+Yoshi|Birdo
+Donkey Kong|Diddy Kong
+Donkey Kong|King Kong
+Sonic|Shadow
+Tails|Knuckles
+Mario|Sonic
+Link|Zelda
+Carapace rouge|Carapace bleue
+Carapace verte|Carapace rouge
+Peau de banane|Carapace verte
+Étoile|Champignon
+Mario Kart|Crash Team Racing
+Ryu|Ken
+Chun-Li|Cammy
+Scorpion|Sub-Zero
+Street Fighter|Tekken
+Tekken|Mortal Kombat
+Pac-Man|Ms. Pac-Man
+Tetris|Puyo Puyo
+Crash Bandicoot|Spyro
+Fortnite|PUBG
+Fortnite|Apex Legends
+Minecraft|Terraria
+Minecraft|Roblox
+Creeper|Zombie
+Enderman|Squelette
+Diamant|Émeraude
+Pioche|Pelle
+Nether|End
+Steve|Alex
+Call of Duty|Battlefield
+Counter-Strike|Valorant
+Overwatch|Valorant
+AK-47|M4
+Sniper|Fusil à pompe
+Grenade|Molotov
+League of Legends|Dota 2
+Yasuo|Yone
+Jinx|Vi
+World of Warcraft|Dofus
+Clash of Clans|Clash Royale
+Clash Royale|Brawl Stars
+FIFA|PES
+Gran Turismo|Forza
+Need for Speed|Burnout
+GTA V|GTA San Andreas
+CJ|Franklin
+Trevor|Michael
+Los Santos|Vice City
+Ezio|Altaïr
+Assassin's Creed|Prince of Persia
+Lara Croft|Nathan Drake
+Uncharted|Tomb Raider
+Kratos|Dante
+Joel|Ellie
+The Last of Us|Resident Evil
+Resident Evil|Silent Hill
+Leon Kennedy|Chris Redfield
+Final Fantasy|Dragon Quest
+Cloud|Sephiroth
+Dark Souls|Elden Ring
+The Witcher|Skyrim
+Halo|Doom
+Metal Gear Solid|Splinter Cell
+Les Sims|Animal Crossing
+Among Us|Fall Guys
+Subway Surfers|Temple Run
+Candy Crush|Bejeweled
+Wii Sports|Wii Fit
+PS4|PS5
+PlayStation|Xbox
+Wii|Wii U
+Switch|Switch 2
+Game Boy|Game Boy Advance
+Nintendo DS|PSP
+Manette|Joystick
+Steam|Epic Games
+Twitch|YouTube

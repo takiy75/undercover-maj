@@ -1,0 +1,44 @@
+Nike|Adidas
+Adidas|Puma
+Lacoste|Ralph Lauren
+Lacoste|Puma
+Gucci|Louis Vuitton
+Chanel|Dior
+Rolex|Louis Vuitton
+Apple|Samsung
+Microsoft|Google
+Apple|Google
+PlayStation|Xbox
+Nintendo|PlayStation
+Instagram|Snapchat
+Instagram|TikTok
+TikTok|YouTube
+YouTube|Twitch
+WhatsApp|Telegram
+Telegram|Snapchat
+Discord|Twitch
+Netflix|Disney+
+Netflix|YouTube
+Spotify|Deezer
+McDonald's|Burger King
+McDonald's|KFC
+Burger King|Quick
+KFC|O'Tacos
+Starbucks|McDonald's
+Amazon|AliExpress
+Vinted|Le Bon Coin
+Shein|Vinted
+Shein|AliExpress
+Zara|H&M
+Uber|Uber Eats
+Uber Eats|Deliveroo
+Carrefour|Lidl
+IKEA|Decathlon
+BMW|Mercedes
+Audi|BMW
+Ferrari|Lamborghini
+Bugatti|Ferrari
+Peugeot|Renault
+Tesla|Mercedes
+Lego|Playmobil
+IKEA|Lego

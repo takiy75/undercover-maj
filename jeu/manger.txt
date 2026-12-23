@@ -1,0 +1,43 @@
+Couscous|Tajine
+Couscous|Riz
+Kebab|Tacos français
+Kebab|Burger
+Burger|Hot-dog
+Pizza|Quiche
+Pizza|Burger
+Pâtes|Riz
+Sushi|Nems
+Ramen|Pho
+Ramen|Pâtes
+Frites|Chips
+Croissant|Pain au chocolat
+Crêpe|Gaufre
+Crêpe|Msemen
+Msemen|Baghrir
+Makrout|Corne de gazelle
+Harira|Chorba
+Brick|Samoussa
+Nems|Samoussa
+Merguez|Kefta
+Merguez|Hot-dog
+Nutella|Beurre de cacahuète
+Nutella|Confiture
+Miel|Confiture
+Glace|Yaourt
+Coca-Cola|Pepsi
+Coca-Cola|Red Bull
+Thé à la menthe|Café
+Café|Chocolat chaud
+Café|Red Bull
+Pastèque|Melon
+Orange|Clémentine
+Orange|Citron
+Fraise|Framboise
+Fraise|Pastèque
+Banane|Citron
+Datte|Figue
+Avocat|Kiwi
+Camembert|Raclette
+Raclette|Fondue
+Ketchup|Mayonnaise
+Ketchup|Harissa

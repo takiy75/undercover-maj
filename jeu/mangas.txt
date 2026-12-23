@@ -1,0 +1,280 @@
+Zoro|Tanjiro
+Zoro|Ichigo
+Zoro|Kenpachi
+Zoro|Mihawk
+Zoro|Kenshin
+Zoro|Deku
+Ichigo|Tanjiro
+Ichigo|Renji
+Ichigo|Kenpachi
+Gojo|Kakashi
+Gojo|Kirua
+Gojo|Geto
+Gojo|Livaï
+Gojo|Nanami
+Aizawa|Kakashi
+Iruka|Kakashi
+Obito|Kakashi
+Katakuri|Kakashi
+Luffy|Goku
+Luffy|Natsu
+Luffy|Naruto
+Luffy|Gon
+Luffy|Sasha
+Luffy|Law
+Goku|Gon
+Goku|Naruto
+Goku|Bardock
+Naruto|Asta
+Naruto|Yuji Itadori
+Naruto|Minato
+Naruto|Boruto
+Naruto|Gaara
+Asta|Deku
+Natsu|Asta
+Sasuke|Vegeta
+Sasuke|Megumi
+Sasuke|Kurapika
+Sasuke|Itachi
+Sasuke|Eren
+Bakugo|Vegeta
+Bakugo|Inosuke
+Bakugo|Deidara
+Bakugo|Kirishima
+Madara|Obito
+Madara|Hashirama
+Madara|Aizen
+Madara|Pain
+Kyubi|Sukuna
+Kyubi|Shukaku
+Kyubi|Gamabunta
+Eren|Denji
+Eren|Kaneki
+Denji|Kaneki
+Light Yagami|Lelouch
+Light Yagami|L
+L|Near
+L|Détective Conan
+L|Shikamaru
+Shinichi Kudo|Heiji Hattori
+Saitama|Krilin
+Saitama|All Might
+Saitama|Goku
+Krilin|Tenshinhan
+Krilin|Yamcha
+Genos|Franky
+Genos|C-17
+Franky|C-16
+C-17|C-18
+Muzan|Dio
+Muzan|Orochimaru
+Muzan|Kokushibo
+Orochimaru|Kabuto
+Shenron|Kaido
+Kaido|Big Mom
+Kaido|Barbe Blanche
+Barbe Blanche|Barbe Noire
+Barbe Blanche|Gol D. Roger
+Gol D. Roger|Shanks
+Shanks|Mihawk
+Tortue Géniale|Jiraiya
+Tortue Géniale|Netero
+Tortue Géniale|Maître Kaio
+Jiraiya|Sanji
+Jiraiya|Rayleigh
+Jiraiya|Orochimaru
+Nicky Larson|Sanji
+Zenitsu|Kirua
+Zenitsu|Usopp
+Zenitsu|Kaminari
+Kaminari|Kirua
+Enel|Kirua
+Enel|Crocodile
+Ace|Rengoku
+Ace|Natsu
+Ace|Roy Mustang
+Ace|Sabo
+Ace|Akainu
+Natsu|Endeavor
+Roy Mustang|Endeavor
+Rengoku|Tengen
+Rengoku|Endeavor
+Todoroki|Grey
+Todoroki|Hitsugaya
+Aokiji|Grey
+Aokiji|Hitsugaya
+Aokiji|Kizaru
+Akainu|Kizaru
+Smoker|Crocodile
+Crocodile|Gaara
+Crocodile|Doflamingo
+Hisoka|Baggy
+Hisoka|Illumi
+Hisoka|Kuroro
+Kisame|Arlong
+Kisame|Zabuza
+Jinbe|Arlong
+Mr. Satan|Baggy
+Mr. Satan|Usopp
+Mr. Satan|Kogoro Mouri
+Freezer|Cell
+Freezer|Meruem
+Cell|Meruem
+Cell|Majin Buu
+Cell|Piccolo
+Piccolo|Dende
+Vegeta|Broly
+Vegeta|Raditz
+Nappa|Raditz
+Gogeta|Broly
+Gogeta|Super Saiyan Blue
+Goten|Trunks
+Goten|Gohan
+Gohan|Trunks
+Beerus|Whis
+Goku Black|Zamasu
+Bulma|Nami
+Bulma|Chichi
+Videl|Chichi
+Nami|Lucy
+Nami|Nico Robin
+Nami|Vivi
+Boa Hancock|Nico Robin
+Boa Hancock|Tsunade
+Tsunade|Sakura
+Sakura|Ino
+Sakura|Hinata
+Hinata|Orihime
+Hinata|Neji
+Temari|Ino
+Orihime|Rukia
+Mikasa|Erza
+Mikasa|Livaï
+Mikasa|Annie
+Lucy|Erza
+Uraraka|Tsuyu
+Uraraka|Toga
+Nobara|Maki
+Nobara|Sakura
+Shinobu|Mitsuri
+Shinobu|Kanao
+Nezuko|Kanao
+Power|Makima
+Makima|Reze
+Yor|Mikasa
+Chopper|Panda
+Chopper|Happy
+Chopper|Pochita
+Akamaru|Pochita
+Akamaru|Bond
+Brook|Franky
+Brook|Ryuk
+Ryuk|Rem
+Sanji|Rock Lee
+Rock Lee|Gaï
+Law|Eustass Kid
+Garp|Sengoku
+Garp|Barbe Blanche
+Sasori|Deidara
+Kiba|Inosuke
+Livaï|Erwin
+Reiner|Berthold
+Armin|Erwin
+Titan Colossal|Titan Cuirassé
+Titan Assaillant|Titan Cuirassé
+Titan Bestial|Titan Colossal
+Tanjiro|Giyu
+Giyu|Muichiro
+Akaza|Sukuna
+Akaza|Doma
+Sukuna|Mahito
+Toji|Maki
+Toji|Megumi
+Yuta|Yuji Itadori
+Todo|Yuji Itadori
+Choso|Yuji Itadori
+Shigaraki|Dabi
+Dabi|Endeavor
+Hawks|Endeavor
+Deku|Todoroki
+Deku|All Might
+Gon|Kirua
+Kurapika|Leorio
+Byakuya|Hitsugaya
+Byakuya|Renji
+Aizen|Gin
+Ulquiorra|Grimmjow
+Urahara|Yoruichi
+Natsu|Gajil
+Denji|Aki
+Loid|Yor
+Edward Elric|Alphonse Elric
+Edward Elric|Meliodas
+Meliodas|Ban
+Escanor|All Might
+Olivier Atton|Isagi
+Olivier Atton|Mark Landers
+Isagi|Bachira
+Shoyo Hinata|Kageyama
+Seiya|Shiryu
+Sailor Moon|Card Captor Sakura
+Sung Jinwoo|Kirito
+Mikey|Draken
+Rasengan|Kamehameha
+Rasengan|Chidori
+Kamehameha|Final Flash
+Kamehameha|Getsuga Tensho
+Kamehameha|Genkidama
+Gear 2|Kaioken
+Gear 5|Ultra Instinct
+Gear 4|Bankai
+Bankai|Super Saiyan
+Bankai|Extension du territoire
+Super Saiyan|Super Saiyan God
+Super Saiyan 2|Super Saiyan 3
+Super Saiyan Blue|Ultra Instinct
+Kaioken|Ouverture des huit portes
+Mode Ermite|Mode Kyubi
+Haki|Nen
+Nen|Chakra
+Haki des rois|Haki de l'armement
+Fruit du démon|Alter
+One For All|All For One
+Sharingan|Byakugan
+Sharingan|Rinnegan
+Sharingan|Geass
+Susanoo|Amaterasu
+Souffle de l'eau|Souffle de la flamme
+Akatsuki|Brigade Fantôme
+Akatsuki|Espada
+Espada|Lunes supérieures
+Piliers|Capitaines du Gotei 13
+Piliers|Lunes supérieures
+Quatre Empereurs|Sept Corsaires
+Quatre Empereurs|Amiraux
+Hokage|Roi des pirates
+Hokage|Kazekage
+Examen Chunin|Examen Hunter
+Tenkaichi Budokai|Cell Game
+Marineford|Impel Down
+Grand Line|East Blue
+Konoha|Suna
+Soul Society|Hueco Mundo
+Namek|Planète Vegeta
+Thousand Sunny|Vogue Merry
+Scouter|Lunettes de Conan
+Kunai|Shuriken
+Zanpakuto|Katana
+Démon|Vampire
+Ninja|Samouraï
+Demon Slayer|Jujutsu Kaisen
+One Piece|Fairy Tail
+My Hero Academia|One Punch Man
+Chainsaw Man|Tokyo Ghoul
+Blue Lock|Captain Tsubasa
+Haikyu|Kuroko's Basket
+Dragon Ball Z|Dragon Ball Super
+Black Clover|Fairy Tail
+Naruto Shippuden|Bleach
+Goku|Vegeta
+Luffy|Zoro

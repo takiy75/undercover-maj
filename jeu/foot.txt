@@ -1,0 +1,66 @@
+Messi|Cristiano Ronaldo
+Messi|Maradona
+Messi|Neymar
+Messi|Yamal
+Cristiano Ronaldo|Ronaldo Nazário
+Cristiano Ronaldo|Ibrahimovic
+Mbappé|Dembélé
+Mbappé|Haaland
+Mbappé|Vinicius
+Neymar|Ronaldinho
+Neymar|Vinicius
+Zidane|Platini
+Zidane|Iniesta
+Zidane|Deschamps
+Benzema|Giroud
+Benzema|Lewandowski
+Benzema|Nasri
+Griezmann|Giroud
+Griezmann|Cavani
+Ribéry|Nasri
+Ribéry|Hazard
+Mahrez|Salah
+Mahrez|Ziyech
+Mahrez|Belaïli
+Slimani|Belaïli
+Salah|Mané
+Mané|Drogba
+Hakimi|Ziyech
+Haaland|Lewandowski
+Vinicius|Rodrygo
+Yamal|Doué
+Yamal|Bellingham
+Modric|Kroos
+Modric|Iniesta
+Iniesta|Xavi
+Ronaldinho|Ronaldo Nazário
+Pelé|Maradona
+Pelé|Ronaldinho
+Thierry Henry|Trezeguet
+Thierry Henry|Drogba
+Kanté|Pogba
+De Bruyne|Hazard
+De Bruyne|Kroos
+Ramos|Pepe
+Ramos|Piqué
+Buffon|Casillas
+Buffon|Donnarumma
+Neuer|Lloris
+Lloris|Donnarumma
+Ibrahimovic|Haaland
+Cavani|Suárez
+Beckham|Rooney
+Beckham|Piqué
+Eto'o|Drogba
+Yaya Touré|Pogba
+Osimhen|Eto'o
+Olise|Doué
+Olise|Dembélé
+Varane|Umtiti
+Deschamps|Guardiola
+Guardiola|Mourinho
+Mourinho|Ancelotti
+Real Madrid|FC Barcelone
+PSG|OM
+Carton jaune|Carton rouge
+Penalty|Coup franc

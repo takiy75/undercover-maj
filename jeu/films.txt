@@ -1,0 +1,42 @@
+Titanic|Avatar
+Spider-Man|Batman
+Batman|Superman
+Iron Man|Batman
+Iron Man|Robocop
+Hulk|Thor
+Hulk|Shrek
+Le Joker|Ça
+Avengers|Justice League
+Harry Potter|Le Seigneur des anneaux
+Star Wars|Star Trek
+Jurassic Park|Les Dents de la mer
+King Kong|Godzilla
+Jurassic Park|Godzilla
+Matrix|Inception
+Inception|Interstellar
+Terminator|Robocop
+Rocky|Rambo
+Rocky|Creed
+Fast and Furious|Taxi
+Scarface|Le Parrain
+Scarface|Narcos
+James Bond|Mission impossible
+John Wick|Taken
+Le Roi lion|Aladdin
+La Reine des neiges|Raiponce
+Toy Story|Cars
+Nemo|Ratatouille
+Les Minions|Moi, moche et méchant
+Shrek|Moi, moche et méchant
+Breaking Bad|Narcos
+La Casa de Papel|Squid Game
+La Casa de Papel|Prison Break
+Game of Thrones|Vikings
+Peaky Blinders|Le Parrain
+Stranger Things|Ça
+Friends|How I Met Your Mother
+The Walking Dead|The Last of Us
+Les Simpson|South Park
+Mercredi|Stranger Things
+Lupin|Intouchables
+Lupin|La Casa de Papel

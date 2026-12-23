@@ -1,0 +1,33 @@
+Même nom, autre tête||Luffy~2
+Attaques d’animé|attaques.txt|Kamehameha
+Mangas|mangas.txt|Zoro
+Foot|foot.txt|Zidane
+Pokémon|pokemon.txt|Pikachu
+Jeux vidéo|jeux-video.txt|Mario
+Disney et Pixar|disney.txt|Stitch
+Films et séries|films.txt|Avatar
+Stars|stars.txt|Omar Sy
+Animaux|animaux.txt|Lion
+À manger|manger.txt|Couscous
+Pays et villes|pays.txt|Paris
+Marques|marques.txt|Lego
+Tous les jours|quotidien.txt|Vélo
+Histoire|histoire.txt|Napoléon
+Contes et dessins animés||Cendrillon
+Nature||Tournesol
+Cuisine||Poêle
+Maison||Hamac
+Habits||Kimono
+École||Globe terrestre
+Jouets et jeux||Toboggan
+Transports||Montgolfière
+Lieux||Phare
+Métiers||Astronaute
+Sport||Tennis
+Musique et fêtes||Guitare
+Le corps||Œil
+Le monde||Tour de Pise
+Actions||Faire coucou
+Situations||Remise de diplôme
+Vacances et loisirs||Saut en parachute
+Souvenirs d'enfance||Polaroid

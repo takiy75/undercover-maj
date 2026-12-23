@@ -1,0 +1,71 @@
+Napoléon|Jules César
+Jules César|Auguste
+Jules César|Alexandre le Grand
+Alexandre le Grand|Gengis Khan
+Attila|Gengis Khan
+Louis XIV|Louis XVI
+Louis XIV|Napoléon
+Louis XVI|Robespierre
+Marie-Antoinette|Sissi
+Marie-Antoinette|Louis XVI
+Cléopâtre|Néfertiti
+Toutânkhamon|Ramsès II
+Vercingétorix|Clovis
+Vercingétorix|Spartacus
+Clovis|Charlemagne
+François Ier|Henri IV
+Henri IV|Henri VIII
+Albert Einstein|Isaac Newton
+Albert Einstein|Stephen Hawking
+Isaac Newton|Galilée
+Galilée|Copernic
+Marie Curie|Louis Pasteur
+Thomas Edison|Nikola Tesla
+Léonard de Vinci|Michel-Ange
+Vincent van Gogh|Pablo Picasso
+Pablo Picasso|Salvador Dalí
+Mozart|Beethoven
+Victor Hugo|Molière
+Molière|Shakespeare
+Voltaire|Jean-Jacques Rousseau
+Socrate|Platon
+Christophe Colomb|Magellan
+Christophe Colomb|Vasco de Gama
+Marco Polo|Ibn Battûta
+Marco Polo|Christophe Colomb
+Gandhi|Nelson Mandela
+Martin Luther King|Malcolm X
+Martin Luther King|Nelson Mandela
+George Washington|Abraham Lincoln
+Abraham Lincoln|John F. Kennedy
+John F. Kennedy|Barack Obama
+Winston Churchill|Charles de Gaulle
+Charles de Gaulle|Jean Moulin
+Elizabeth II|Reine Victoria
+Elizabeth II|Lady Diana
+Lénine|Staline
+Karl Marx|Lénine
+Adolf Hitler|Mussolini
+Adolf Hitler|Staline
+Che Guevara|Fidel Castro
+Neil Armstrong|Buzz Aldrin
+Neil Armstrong|Youri Gagarine
+Émir Abdelkader|Larbi Ben M'hidi
+Émir Abdelkader|Saladin
+Houari Boumédiène|Ahmed Ben Bella
+La Kahina|Fatma N'Soumer
+Massinissa|Jugurtha
+Hannibal|Jules César
+Saladin|Richard Cœur de Lion
+Avicenne|Averroès
+Mohamed Ali|Mike Tyson
+Pelé|Maradona
+Bruce Lee|Jackie Chan
+Charlie Chaplin|Walt Disney
+Elvis Presley|Michael Jackson
+Marilyn Monroe|Brigitte Bardot
+Al Capone|Pablo Escobar
+Jeanne d'Arc|Marie-Antoinette
+Zeus|Poséidon
+Thor|Odin
+Hercule|Achille

@@ -1,0 +1,54 @@
+Mickey|Minnie
+Mickey|Donald
+Mickey|Rémy
+Minnie|Daisy Duck
+Donald|Picsou
+Donald|Daisy Duck
+Dingo|Pluto
+Tic et Tac|Timon et Pumbaa
+Winnie l'ourson|Baloo
+Winnie l'ourson|Tigrou
+Blanche-Neige|Cendrillon
+Cendrillon|Aurore
+Blanche-Neige|Aurore
+Maléfique|La Méchante Reine
+Maléfique|Ursula
+Cruella|La Méchante Reine
+Ariel|Vaiana
+Ariel|Rebelle
+Belle|Cendrillon
+Belle|Jasmine
+La Bête|Sulli
+Gaston|Flynn Rider
+Jafar|Scar
+Jafar|Capitaine Crochet
+Le Génie|Maui
+Le Génie|Stitch
+Pocahontas|Mulan
+Pocahontas|Vaiana
+Mulan|Rebelle
+Elsa|Anna
+Elsa|Tiana
+Olaf|Baymax
+Simba|Mufasa
+Simba|Bambi
+Mufasa|Scar
+Mowgli|Tarzan
+Bambi|Dumbo
+Pinocchio|Peter Pan
+Pinocchio|Woody
+La Fée Clochette|Tiana
+Judy Hopps|Nick Wilde
+Woody|Buzz l'Éclair
+Woody|Jessie
+Flash McQueen|Martin
+Dory|Nemo
+Bob Razowski|Sulli
+Stitch|Bob Razowski
+Monsieur Indestructible|Elastigirl
+Buzz l'Éclair|Monsieur Indestructible
+Wall-E|Baymax
+Carl|Picsou
+Joie|Tristesse
+Miguel|Mowgli
+Rémy|Dumbo
