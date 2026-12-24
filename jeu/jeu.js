@@ -10,7 +10,7 @@ function commun(a,b){for(var i=0;i<a.length;i++)if(b.indexOf(a[i])>=0)return tru
 function net(s){return s.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g,'');}
 
 function Jeu(){this.joueurs=[];this.themes={};this.noms=[];this.f={};this.joues={};this.phase='salon';this.choisis=[];this.photos={};this.vedettes={};this.motCivil=this.motUC=this.gagnants=this.essai=this.message='';
- this.nUC=1;this.nBlanc=0;this.tour=0;this.parle=0;this.prochain=1;this.auto=true;this.ordre=[];this.candidats=[];this.elimine=null;this.egalite=false;this.unTel=false;this.anec={};this.liens={};this.bilan=null;this.compte=false;this.compteDe=null;}
+ this.nUC=1;this.nBlanc=0;this.tour=0;this.parle=0;this.prochain=1;this.auto=true;this.ordre=[];this.candidats=[];this.elimine=null;this.egalite=false;this.unTel=false;this.anec={};this.liens={};this.bilan=null;this.compte=false;this.compteDe=null;this.piece=null;}
 var P=Jeu.prototype;
 P.ajouterTheme=function(nom,texte,vedette){if(vedette)this.vedettes[nom]=vedette;if(!this.themes[nom]){this.noms.push(nom);this.themes[nom]=[];}this.themes[nom]=this.themes[nom].concat(texte.split(/\r?\n/).map(function(s){return s.trim().split('|')}).filter(function(p){return p.length===2&&p[1]!==''}));};
 // familles : 'Categorie|mot|mot|mot...', deux mots de la meme famille font toujours une bonne paire
@@ -49,7 +49,7 @@ P.chauffer=function(){this.compter();this.noms.forEach(this.restantes,this);};
 P.tirer=function(r){for(var l=r.l;;){var i=alea(l.length),p=l[i];if(this.score(p,r.min)===r.min)return p;l[i]=l[l.length-1];l.pop();}};
 // l'effet de la photo suit la categorie. « Meme nom » ne doit pas se reconnaitre : un personnage garde l'effet de son univers, le reste prend celui de tous les jours
 P.effet=function(t,nom){if(!nom)return t;var m=this;return ['Mangas','Disney et Pixar','Contes et dessins animés','Jeux vidéo','Pokémon','Films et séries'].find(function(c){return (m.themes[c]||[]).some(function(p){return p[0]===nom||p[1]===nom})})||'Tous les jours';};
-P.lancer=function(){if(this.enPartie())return;var n=this.joueurs.length,m=this;if(n<3)throw new Refus('Il faut au moins 3 joueurs');if(n-this.nUC-this.nBlanc<=this.nUC+this.nBlanc)throw new Refus("Trop d'infiltrés : il faut plus de civils");
+P.lancer=function(){if(this.enPartie())return;this.piece=null;var n=this.joueurs.length,m=this;if(n<3)throw new Refus('Il faut au moins 3 joueurs');if(n-this.nUC-this.nBlanc<=this.nUC+this.nBlanc)throw new Refus("Trop d'infiltrés : il faut plus de civils");
  // jamais une paire deja jouee tant qu'il en reste, et d'abord des mots que personne n'a encore vus ; la categorie est tiree avant la paire, pour que les grosses ne prennent pas toute la place
  var noms=this.choisis.length?this.choisis:this.noms,min=1/0,bons=[];this.compter();
  noms.forEach(function(t){var r=m.restantes(t);if(r.min<min){min=r.min;bons=[];}if(r.l.length&&r.min===min)bons.push([r,t]);});
@@ -83,16 +83,23 @@ P.verifierAvis=function(){var v=this.vivants(),n=function(q){return v.filter(fun
 P.dit=function(j,hote,qui){if(this.phase!=='indices'||this.ordre[this.parle]!==qui||!hote&&(!j||j.id!==qui))return;this.parle++;this.verifierParole();};
 P.encore=function(){if(this.phase==='debat'||this.unTel&&this.phase==='vote'){this.ordonner();this.phase='indices';}};
 P.arreter=function(){if(this.enPartie())this.salon();};
-P.salon=function(){this.phase='salon';this.joueurs.forEach(function(j){j.enJeu=false;j.role=j.mot='';});this.regler();};
+P.salon=function(){this.phase='salon';this.piece=null;this.joueurs.forEach(function(j){j.enJeu=false;j.role=j.mot='';});this.regler();};
 P.ouvrirVote=function(c){if(c.length<2)c=this.vivants().map(function(j){return j.id});this.candidats=c;this.joueurs.forEach(function(j){j.vote=j.voix=0});this.phase='vote';};
 P.voter=function(j,cible){if(this.phase!=='vote'||!j.enJeu||!j.vivant)return;if(cible===j.id)throw new Refus('Tu ne peux pas voter pour toi');if(this.candidats.indexOf(cible)<0)return;j.vote=cible;this.verifierVotes();};
 P.verifierVotes=function(){if(this.vivants().every(function(x){return x.vote!==0}))this.depouiller();};
 P.depouiller=function(){var m=this,max=0,tete=[];this.joueurs.forEach(function(j){j.voix=0});this.vivants().forEach(function(j){var c=m.par(j.vote);if(c)max=Math.max(max,++c.voix);});this.juger();
  this.candidats.forEach(function(id){var c=m.par(id);if(c&&c.voix===max)tete.push(id);});this.egalite=max===0||tete.length!==1;this.elimine=null;this.essai='';
- if(this.egalite){this.message=max>0&&tete.length<this.candidats.length?'revote':'personne';this.candidats=tete;}else{this.elimine=this.par(tete[0]);this.elimine.vivant=false;this.message='';}this.phase='verdict';};
+ if(this.egalite){if(tete.length>1&&max>0)this.duel(tete);else{this.message='personne';this.candidats=tete;}}else{this.elimine=this.par(tete[0]);this.elimine.vivant=false;this.message='';}this.phase='verdict';};
+// egalite : pile ou face. Deux joueurs (tires au sort s'ils sont plus), l'un des deux choisit son cote, l'autre a le cote qui reste ; le perdant est elimine
+P.duel=function(l){var d=melanger(l.slice()).slice(0,2);this.candidats=l;this.message='piece';this.piece={a:d[0],b:d[1],qui:d[alea(2)],n:l.length,choix:'',res:'',perd:0};};
+P.duelDe=function(a,b){if(!this.unTel||this.phase!=='vote'||a===b)return;var m=this;if([a,b].some(function(i){var j=m.par(i);return !j||!j.enJeu||!j.vivant}))return;this.essai='';this.egalite=true;this.elimine=null;this.phase='verdict';this.duel([a,b]);};
+P.pile=function(j,hote,v){var p=this.piece;if(this.phase!=='verdict'||!p||p.choix||v!=='pile'&&v!=='face'||!hote&&(!j||j.id!==p.qui))return;p.choix=v;p.res=alea(2)?'pile':'face';p.perd=p.res===v?(p.qui===p.a?p.b:p.a):p.qui;};
+P.tomber=function(){var p=this.piece;if(this.phase!=='verdict'||!p||!p.res)return;this.piece=null;this.elimine=this.par(p.perd);this.elimine.vivant=false;this.message='';};
+// photo d'un joueur : elle arrive en morceaux (une requete ne depasse pas 4 Ko), reste dans la memoire de l'hote et s'efface avec la partie
+P.portrait=function(j,i,n,v){if(n===0){j.ph=0;j.img=j.morceaux=null;return;}if(n<1||n>8||i<0||i>=n||!/^[A-Za-z0-9_-]{1,3600}$/.test(v))return;if(i===0)j.morceaux=[];var m=j.morceaux;if(!m||m.length!==i)return;m.push(v);if(i===n-1){j.img=m.join('');j.morceaux=null;j.ph=1+alea(900000000);}};
 P.deviner=function(j,mot){if(this.phase!=='blanc'||this.elimine!==j||!mot.trim())return;this.essai=mot.trim().slice(0,40);if(net(this.essai)===net(nu(this.motCivil)))this.finir('blanc');else this.phase='rate';};
 P.suite=function(){switch(this.phase){case 'mot':this.phase='indices';break;case 'indices':this.parle++;this.verifierParole();break;case 'vote':this.depouiller();break;
- case 'verdict':if(this.elimine&&this.elimine.role==='blanc')this.phase='blanc';else if(this.message==='revote')this.ouvrirVote(this.candidats.slice());else this.tourSuivant();break;
+ case 'verdict':if(this.piece)return;if(this.elimine&&this.elimine.role==='blanc')this.phase='blanc';else this.tourSuivant();break;
  case 'blanc':this.essai='';this.tourSuivant();break;case 'rate':this.tourSuivant();break;case 'fin':this.salon();}};
 P.tourSuivant=function(){if(!this.verifierFin()){this.tour++;this.ordonner();this.phase='indices';}};
 P.verifierFin=function(){var c=0,i=0;this.vivants().forEach(function(j){j.role==='civil'?c++:i++});if(!i)this.finir('civils');else if(c<=1)this.finir('infiltres');else return false;return true;};
@@ -112,15 +119,15 @@ P.eliminer=function(id){if(this.phase!=='vote')return;var j=this.par(id);if(id&&
 P.discuter=function(){if(this.phase==='indices'){this.parle=this.ordre.length;this.verifierParole();}};
 P.retirer=function(id){var j=this.par(id);if(!j)return;var ph=this.phase,jouait=this.enPartie()&&j.enJeu&&j.vivant,devinait=ph==='blanc'&&this.elimine===j,rang=this.ordre.indexOf(id);if(jouait)this.departs++;var pas=function(x){return x!==id};
  this.joueurs=this.joueurs.filter(function(x){return x!==j});this.ordre=this.ordre.filter(pas);if(rang>=0&&rang<this.parle)this.parle--;this.candidats=this.candidats.filter(pas);this.regler();
- if(this.elimine===j&&!devinait){this.elimine=null;this.message='personne';}if(devinait){this.elimine=null;this.tourSuivant();return;}
+ if(this.piece&&(id===this.piece.a||id===this.piece.b)){this.piece=null;this.message='personne';}if(this.elimine===j&&!devinait){this.elimine=null;this.message='personne';}if(devinait){this.elimine=null;this.tourSuivant();return;}
  if(!jouait||ph==='rate'||ph==='blanc'||ph==='verdict')return;if(this.verifierFin())return;if(this.parle===0&&this.ordre.length&&this.par(this.ordre[0]).role==='blanc')this.ordonner();
  if(ph==='mot')this.verifierVus();else if(ph==='indices')this.verifierParole();else if(ph==='debat')this.verifierAvis();else if(ph==='vote'){this.joueurs.forEach(function(x){if(x.vote===id)x.vote=0});if(this.candidats.length<2)this.ouvrirVote(this.candidats);else this.verifierVotes();}};
 // ce qu'un telephone a le droit de savoir : son mot a lui, jamais celui des autres avant la fin
 P.etat=function(moi,hote,liens,t){var m=this,ph=this.phase,fin=ph==='fin',jm=moi?moi.mot:'',dep=ph==='verdict',mc=fin?this.motCivil:'',mu=fin?this.motUC:'';if(moi)moi.la=t;
  var o={phase:ph,hote:hote,unTel:this.unTel,tour:this.tour,uc:this.nUC,blanc:this.nBlanc,auto:this.auto,choisis:this.choisis,themes:this.noms.map(function(n){return {nom:n,n:m.themes[n].length,photo:m.photos[n]||''}}),besoin:ph==='debat'?this.besoin():0,
   moi:moi?ph==='mot'&&moi.enJeu&&!moi.vu&&!(moi.carte>=0)?{id:moi.id,nom:moi.nom,carte:-1,enJeu:true,vivant:true,vu:false}:{id:moi.id,nom:moi.nom,carte:moi.carte,enJeu:moi.enJeu,vivant:moi.vivant,vu:moi.vu,vote:moi.vote,avis:moi.avis,blanc:moi.role==='blanc',role:fin?moi.role:'',mot:nu(jm),cat:jm?this.univers:'',photo:this.fiche(jm,0),desc:jm.indexOf('~')<0||fin?this.fiche(jm,1):'',anec:moi.mot&&this.anec['$'+moi.mot]||[],mission:!this.unTel&&moi.enJeu&&moi.mission?{t:moi.mission.t,c:moi.mission.c,fait:this.compte}:null}:null,
-  joueurs:this.joueurs.map(function(j){return {id:j.id,nom:j.nom,carte:j.carte,pts:j.pts,et:j.et,enJeu:j.enJeu,vivant:j.vivant,la:m.unTel||t-j.la<8000,avis:ph==='debat'&&j.enJeu&&j.vivant?j.avis:'',ok:ph==='mot'?j.vu:ph==='vote'&&j.vote!==0,voix:dep?j.voix:0,pour:dep?j.vote:0,role:fin||j.enJeu&&!j.vivant?j.role:''}}),
-  partis:this.departs||0,reste:this.vivants().filter(function(j){return j.role!=='civil'}).length,parle:this.parle,ordre:this.ordre,candidats:ph==='vote'?this.candidats:[],elimine:this.elimine?this.elimine.id:0,message:this.message,essai:this.essai,gagnants:fin?this.gagnants:'',
+  joueurs:this.joueurs.map(function(j){return {id:j.id,nom:j.nom,carte:j.carte,pts:j.pts,et:j.et,ph:j.ph||0,enJeu:j.enJeu,vivant:j.vivant,la:m.unTel||t-j.la<8000,avis:ph==='debat'&&j.enJeu&&j.vivant?j.avis:'',ok:ph==='mot'?j.vu:ph==='vote'&&j.vote!==0,voix:dep?j.voix:0,pour:dep?j.vote:0,role:fin||j.enJeu&&!j.vivant?j.role:''}}),
+  partis:this.departs||0,reste:this.vivants().filter(function(j){return j.role!=='civil'}).length,parle:this.parle,ordre:this.ordre,candidats:ph==='vote'?this.candidats:[],elimine:this.elimine?this.elimine.id:0,message:this.message,piece:dep&&this.piece?this.piece:null,essai:this.essai,gagnants:fin?this.gagnants:'',
   motCivil:nu(mc),motUC:nu(mu),jumeaux:!!mc&&nu(mc)===nu(mu),photoCivil:this.fiche(mc,0),photoUC:this.fiche(mu,0),descCivil:this.fiche(mc,1),descUC:this.fiche(mu,1)};
  if(fin){o.bilan=this.bilan;o.lien=this.liens[[mc,mu].sort().join('|')]||'';o.anecCivil=this.anec['$'+mc]||[];o.anecUC=this.anec['$'+mu]||[];}
  if(hote)o.liens=liens;return o;};
@@ -143,15 +150,15 @@ var jeu=new Jeu(),cacheQR={};
 function entier(p,k){return /^[+-]?\d{1,9}$/.test(p[k]||'')?parseInt(p[k],10):0;}
 function lire(s){var p={};s.split('&').forEach(function(x){var i=x.indexOf('=');if(i>0)p[x.slice(0,i)]=decodeURIComponent(x.slice(i+1).replace(/\+/g,' '));});return p;}
 // une requete /a : renvoie le JSON pour ce telephone
-function agir(corps,hote,adresses){var p=lire(corps),erreur='',jeton=p.t||'',a=p.a||'',j=jeu.unTel?hote?jeu.courant():null:jeu.parJeton(jeton);
- try{switch(a){case 'rejoindre':if(jeu.unTel)throw new Refus('Cette partie se joue sur un seul téléphone');if(!j){jeton=jeu.rejoindre(p.v||'');if(hote)jeu.hoteJeton=jeton;}break;case 'vu':if(j)jeu.vu(j);break;case 'carte':if(!jeu.unTel){if(j)jeu.choisir(j,entier(p,'v'));break;}if(hote)jeu.prendre(entier(p,'v'),p.nom||'');break;case 'voter':if(j)jeu.voter(j,entier(p,'v'));break;case 'radar':if(j)jeu.radar(j,entier(p,'q'),entier(p,'v'));break;case 'pari':if(j)jeu.pari(j,entier(p,'v'));break;case 'deviner':if(j)jeu.deviner(j,p.v||'');break;case 'quitter':if(j&&!jeu.unTel)jeu.retirer(j.id);break;case 'dit':jeu.dit(j,hote,entier(p,'v'));break;case 'avis':if(j)jeu.avis(j,p.v);break;case '':break;
+function agir(corps,hote,adresses){var p=lire(corps),erreur='',jeton=p.t||'',a=p.a||'',ph=null,j=jeu.unTel?hote?jeu.courant():null:jeu.parJeton(jeton);
+ try{switch(a){case 'rejoindre':if(jeu.unTel)throw new Refus('Cette partie se joue sur un seul téléphone');if(!j){jeton=jeu.rejoindre(p.v||'');if(hote)jeu.hoteJeton=jeton;}break;case 'vu':if(j)jeu.vu(j);break;case 'carte':if(!jeu.unTel){if(j)jeu.choisir(j,entier(p,'v'));break;}if(hote)jeu.prendre(entier(p,'v'),p.nom||'');break;case 'voter':if(j)jeu.voter(j,entier(p,'v'));break;case 'radar':if(j)jeu.radar(j,entier(p,'q'),entier(p,'v'));break;case 'pari':if(j)jeu.pari(j,entier(p,'v'));break;case 'deviner':if(j)jeu.deviner(j,p.v||'');break;case 'portrait':if(j&&!jeu.unTel)jeu.portrait(j,entier(p,'i'),entier(p,'n'),p.v||'');break;case 'voir':if(!jeu.unTel&&(j||hote)){var x=jeu.par(entier(p,'v'));if(x&&x.ph)ph={id:x.id,ph:x.ph,img:x.img};}break;case 'pile':jeu.pile(j,hote,p.v);break;case 'quitter':if(j&&!jeu.unTel)jeu.retirer(j.id);break;case 'dit':jeu.dit(j,hote,entier(p,'v'));break;case 'avis':if(j)jeu.avis(j,p.v);break;case '':break;
   default:if(!hote)throw new Refus("Seul l'hôte peut faire ça");if(p.p!==undefined&&p.p!==jeu.phase)break; // un double appui ne saute pas une etape
-   switch(a){case 'config':jeu.config(entier(p,'uc'),entier(p,'blanc'));break;case 'conseil':if(!jeu.enPartie()){jeu.auto=true;jeu.regler();}break;case 'categorie':jeu.categorie(p.v||'');break;case 'lancer':jeu.lancer();break;case 'suite':jeu.suite();break;case 'mode':jeu.mode(p.v==='un');break;case 'arreter':jeu.arreter();break;case 'retirer':jeu.retirer(entier(p,'v'));break;
-    default:if(jeu.unTel)switch(a){case 'ajouter':jeu.rejoindre(p.v||'');break;case 'eliminer':jeu.eliminer(entier(p,'v'));break;case 'discuter':jeu.discuter();break;case 'voteTous':if(jeu.phase==='debat'||jeu.phase==='indices')jeu.ouvrirVote([]);break;case 'encore':jeu.encore();break;case 'nombre':jeu.nombre(entier(p,'v'));break;case 'carte':jeu.prendre(entier(p,'v'),p.nom||'');break;case 'paire':jeu.autrePaire();}}}
+   switch(a){case 'config':jeu.config(entier(p,'uc'),entier(p,'blanc'));break;case 'conseil':if(!jeu.enPartie()){jeu.auto=true;jeu.regler();}break;case 'categorie':jeu.categorie(p.v||'');break;case 'lancer':jeu.lancer();break;case 'suite':jeu.suite();break;case 'tombe':jeu.tomber();break;case 'mode':jeu.mode(p.v==='un');break;case 'arreter':jeu.arreter();break;case 'retirer':jeu.retirer(entier(p,'v'));break;
+    default:if(jeu.unTel)switch(a){case 'ajouter':jeu.rejoindre(p.v||'');break;case 'eliminer':jeu.eliminer(entier(p,'v'));break;case 'duel':jeu.duelDe(entier(p,'v'),entier(p,'q'));break;case 'discuter':jeu.discuter();break;case 'voteTous':if(jeu.phase==='debat'||jeu.phase==='indices')jeu.ouvrirVote([]);break;case 'encore':jeu.encore();break;case 'nombre':jeu.nombre(entier(p,'v'));break;case 'carte':jeu.prendre(entier(p,'v'),p.nom||'');break;case 'paire':jeu.autrePaire();}}}
  }catch(x){if(!x||!x.refus)throw x;erreur=x.refus;}
  // un seul telephone : l'ecran montre le joueur qui tient le telephone, ou celui qui veut revoir son mot
  if(jeu.unTel){jeton='';j=hote?jeu.courant()||(jeu.enPartie()&&jeu.vivants().find(function(x){return x.id===entier(p,'voir')}))||null:null;}else j=jeu.parJeton(jeton);var liens=hote?adresses.split(',').filter(Boolean).map(function(u){return {url:u,qr:cacheQR[u]||(cacheQR[u]=qr(u))}}):[];
- return JSON.stringify({t:j?jeton:'',erreur:erreur,e:jeu.etat(j,hote,liens,Date.now())});}
+ return JSON.stringify({t:j?jeton:'',erreur:erreur,portrait:ph||undefined,e:jeu.etat(j,hote,liens,Date.now())});}
 // le nom que les iPhone proches voient ; vide tant que l'hote n'a pas ouvert de partie a plusieurs telephones
 function annonce(){var j=jeu.unTel?null:jeu.parJeton(jeu.hoteJeton);return j?j.nom:'';}
 return {Jeu:Jeu,jeu:jeu,annonce:annonce,agir:agir,qr:qr,net:net,melanger:melanger,joues:function(){return Object.keys(jeu.joues).map(function(k){return k+'='+jeu.joues[k]}).join('\n')},dejaJoues:function(s){var j=jeu.joues,n=0;s.split('\n').forEach(function(x){var a=x.split('='),p=a[0].split('|');if(p.length===2)j[cle(p[0],p[1])]=parseInt(a[1],10)||1});

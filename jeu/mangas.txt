@@ -3,7 +3,6 @@ Zoro|Ichigo
 Zoro|Kenpachi
 Zoro|Mihawk
 Zoro|Kenshin
-Zoro|Deku
 Ichigo|Tanjiro
 Ichigo|Renji
 Ichigo|Kenpachi

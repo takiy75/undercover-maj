@@ -2,6 +2,13 @@
 
 Mises à jour automatiques du jeu.
 
+## Version 1.1 · Pile ou face
+24 décembre 2026
+
+- Égalité des votes : pile ou face ! Un joueur choisit son côté, le perdant est éliminé
+- Chacun peut mettre sa propre photo en rejoignant la partie
+- Mots triés : les paires sans rapport ont été retirées
+
 ## Version 1.0 · La version 1.0
 24 décembre 2026
 

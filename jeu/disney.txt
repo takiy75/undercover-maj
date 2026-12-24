@@ -28,7 +28,6 @@ Pocahontas|Mulan
 Pocahontas|Vaiana
 Mulan|Rebelle
 Elsa|Anna
-Elsa|Tiana
 Olaf|Baymax
 Simba|Mufasa
 Simba|Bambi
@@ -37,7 +36,6 @@ Mowgli|Tarzan
 Bambi|Dumbo
 Pinocchio|Peter Pan
 Pinocchio|Woody
-La Fée Clochette|Tiana
 Judy Hopps|Nick Wilde
 Woody|Buzz l'Éclair
 Woody|Jessie
@@ -50,5 +48,3 @@ Buzz l'Éclair|Monsieur Indestructible
 Wall-E|Baymax
 Carl|Picsou
 Joie|Tristesse
-Miguel|Mowgli
-Rémy|Dumbo

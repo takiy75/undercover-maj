@@ -7,7 +7,6 @@ Chidori|Éclair noir
 Chidori|Souffle de la foudre
 Raikiri|Godspeed
 Rasen Shuriken|Kienzan
-Multi-clonage|Gomu Gomu no Gatling
 Boule de feu suprême|Hiken
 Boule de feu suprême|Amaterasu
 Amaterasu|Souffle de la flamme
@@ -30,9 +29,7 @@ Galick Gun|Violet
 Genkidama|Boule de la mort
 Kaioken|Gear 5
 Makankosappo|Cero
-Hakai|Death Note
 Kienzan|Getsuga Tensho
-Morsure du soleil|The World
 Gomu Gomu no Pistol|Detroit Smash
 Gomu Gomu no Pistol|Coup de poing sérieux
 Gomu Gomu no Gatling|Ora Ora
