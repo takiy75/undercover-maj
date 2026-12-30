@@ -2,6 +2,12 @@
 
 Mises à jour automatiques du jeu.
 
+## Version 1.1.2 · Duel de rayons
+30 décembre 2026
+
+- Égalité des votes : fini le pile ou face, place au duel ! Les deux joueurs tapent le plus vite possible, le perdant est éliminé
+- Sur un seul téléphone : posez-le entre vous, un joueur tape en bas, l’autre en haut
+
 ## Version 1.1.1 · Sans missions secrètes
 30 décembre 2026
 
