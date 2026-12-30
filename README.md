@@ -2,6 +2,12 @@
 
 Mises à jour automatiques du jeu.
 
+## Version 1.1.1 · Sans missions secrètes
+30 décembre 2026
+
+- Les missions secrètes sont retirées : la partie commence directement
+- Le chaud ou froid reste : règle l’aiguille en secret quand tu suspectes quelqu’un, le meilleur flair gagne une étoile
+
 ## Version 1.1 · Pile ou face
 24 décembre 2026
 
